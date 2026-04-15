@@ -1,0 +1,9 @@
+theme: jekyll-theme-cayman
+title: ADBTool 2.0 User Guide
+description: Android Debug Bridge Tool - Complete User Manual
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
